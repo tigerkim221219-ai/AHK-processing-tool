@@ -1,0 +1,144 @@
+﻿========================================
+[2025-11-04 13:54:36.249]
+Process ID: 46192
+Process Name: WindowsTerminal
+Process Path: C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.23.12811.0_x64__8wekyb3d8bbwe\WindowsTerminal.exe
+Window Title: C:\WINDOWS\system32\cmd.exe
+Text Length: 12 characters
+========================================
+Microsoft 서버
+========================================
+
+========================================
+[2025-11-04 13:55:29.129]
+Process ID: 24276
+Process Name: Cursor
+Process Path: C:\Program Files\cursor\Cursor.exe
+Window Title: .plan.md - AHK_처리_도구 - Cursor
+Text Length: 3 characters
+========================================
+333
+========================================
+
+========================================
+[2025-11-04 13:55:43.933]
+Process ID: 46192
+Process Name: WindowsTerminal
+Process Path: C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.23.12811.0_x64__8wekyb3d8bbwe\WindowsTerminal.exe
+Window Title: C:\WINDOWS\system32\cmd.exe
+Text Length: 107 characters
+========================================
+[2025-11-04 13:55:29.129] | PID: 24276 | Cursor | .plan.md - AHK_처리_도구 - Cursor | 3 chars
+  Preview: 333
+
+========================================
+
+========================================
+[2025-11-04 13:57:47.269]
+Process ID: 46192
+Process Name: WindowsTerminal
+Process Path: C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.23.12811.0_x64__8wekyb3d8bbwe\WindowsTerminal.exe
+Window Title: C:\WINDOWS\system32\cmd.exe
+Text Length: 3 characters
+========================================
+333
+========================================
+
+========================================
+[2025-11-04 13:59:11.232]
+Process ID: 46192
+Process Name: WindowsTerminal
+Process Path: C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.23.12811.0_x64__8wekyb3d8bbwe\WindowsTerminal.exe
+Window Title: C:\WINDOWS\system32\cmd.exe
+Text Length: 37 characters
+========================================
+[실행 중] Windows 근접 공유 (Nearby Sharing)
+========================================
+
+========================================
+[2025-11-04 14:03:06.644]
+Process ID: 23244
+Process Name: CrossDeviceSettingsHost
+Process Path: C:\Program Files\WindowsApps\MicrosoftWindows.CrossDevice_1.25092.33.0_x64__cw5n1h2txyewy\CrossDeviceSettingsHost.exe
+Window Title: 모바일 장치 관리
+Text Length: 7 characters
+========================================
+3333355
+========================================
+
+========================================
+[2025-11-04 14:05:07.172]
+Process ID: 12380
+Process Name: ApplicationFrameHost
+Process Path: C:\WINDOWS\system32\ApplicationFrameHost.exe
+Window Title: 설정
+Text Length: 11 characters
+========================================
+33333556776
+========================================
+
+========================================
+[2025-11-04 14:08:34.241]
+Process ID: 40972
+Process Name: PhoneExperienceHost
+Process Path: C:\Program Files\WindowsApps\Microsoft.YourPhone_1.25101.25.0_x64__8wekyb3d8bbwe\PhoneExperienceHost.exe
+Window Title: 휴대폰과 연결
+Text Length: 14 characters
+========================================
+33333556776888
+========================================
+
+========================================
+[2025-11-04 14:11:52.511]
+Process ID: 35928
+Process Name: chrome
+Process Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+Window Title: Microsoft account | 장치 - Chrome
+Text Length: 78 characters
+========================================
+https://account.microsoft.com/devices?fref=home.drawers.devices.manage-devices
+========================================
+
+========================================
+[2025-11-04 14:19:36.285]
+Process ID: 24276
+Process Name: Cursor
+Process Path: C:\Program Files\cursor\Cursor.exe
+Window Title: .plan.md - AHK_처리_도구 - Cursor
+Text Length: 16 characters
+========================================
+3333355677688998
+========================================
+
+========================================
+[2025-11-04 14:26:35.419]
+========================================
+프로세스 정보:
+  Process ID: 35012
+  Process Name: WindowsTerminal
+  Process Path: C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.23.12811.0_x64__8wekyb3d8bbwe\WindowsTerminal.exe
+  Window Title: C:\WINDOWS\system32\cmd.exe
+========================================
+클립보드 형식: Text, UnicodeText, HTML
+========================================
+텍스트 통계:
+  총 문자 수: 3 chars
+  줄 수: 1 lines
+  단어 수: 1 words
+  URL 포함: No
+  이메일 포함: No
+  특수 문자 포함: No
+========================================
+첫 줄:
+키로거
+========================================
+마지막 줄:
+키로거
+========================================
+전체 내용:
+키로거
+========================================
+전체 텍스트 (원본):
+키로거
+========================================
+

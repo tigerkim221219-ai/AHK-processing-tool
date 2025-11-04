@@ -1,0 +1,14 @@
+# 테스트 Python 파일
+def test_function():
+    print("Hello World")
+    if True:
+        print("Test")
+    # 중괄호 테스트 - 닫는 중괄호가 더 많음
+    my_dict = {"key": "value"}
+    my_list = [1, 2, 3]
+    }
+    }
+    }
+    }
+    }
+

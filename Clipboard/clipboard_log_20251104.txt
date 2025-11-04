@@ -1,0 +1,471 @@
+﻿[2025-11-04 13:39:04.094] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:04.220] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:04.325] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:04.445] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:04.570] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:04.693] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:04.799] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:04.907] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:05.013] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:05.134] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:05.256] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:05.363] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:05.468] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:05.575] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:05.697] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:05.822] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:05.943] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:06.068] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:06.174] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:06.280] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:06.388] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:06.508] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:06.631] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:06.754] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:06.862] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:06.968] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:07.077] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:07.197] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:07.320] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:07.439] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:07.546] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:07.652] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:07.772] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:07.894] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:08.001] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:08.107] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:08.214] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:08.337] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:08.460] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:08.584] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:08.705] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:08.813] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:08.920] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:09.028] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:09.150] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:09.273] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:09.397] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:09.515] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:09.624] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:09.731] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:09.852] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:09.976] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:10.098] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:10.222] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:10.328] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:10.435] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:10.543] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:10.665] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:10.787] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:10.895] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:11.001] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:11.109] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:11.217] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:11.324] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:11.447] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:11.570] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:11.693] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:11.801] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:11.923] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:12.029] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:12.137] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:12.257] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:12.378] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:12.486] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:12.593] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:12.699] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:12.821] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:12.947] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:13.067] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:13.190] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:13.299] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:13.405] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:13.514] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:13.637] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:13.772] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:13.894] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:14.000] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:14.109] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:14.217] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:14.325] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:14.446] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:14.567] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:14.673] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:14.781] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:14.886] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:15.007] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:19.241] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:19.383] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:19.504] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:19.611] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:19.718] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:19.824] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:19.947] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:20.068] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:20.190] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:20.297] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:20.404] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:20.523] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:20.645] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:20.753] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:20.859] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:20.967] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:21.088] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:21.212] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:21.324] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:21.441] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:21.552] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:21.656] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:21.763] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:21.871] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:21.991] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:22.116] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:22.237] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:22.345] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:22.452] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:22.564] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:22.682] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:22.800] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:22.907] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:23.014] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:23.121] | Error: Unable to find type [ClipboardTracker]. | Text: 제일 좋아하는 술은?
+[2025-11-04 13:39:23.246] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+
+[2025-11-04 13:39:23.368] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+
+[2025-11-04 13:39:23.491] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+
+[2025-11-04 13:39:23.615] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+
+[2025-11-04 13:39:23.736] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+
+[2025-11-04 13:39:23.842] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+
+[2025-11-04 13:39:23.950] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+
+[2025-11-04 13:39:24.058] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+
+[2025-11-04 13:39:24.179] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+
+[2025-11-04 13:39:24.302] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+
+[2025-11-04 13:39:24.408] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+
+[2025-11-04 13:39:24.514] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+
+[2025-11-04 13:39:24.637] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+
+[2025-11-04 13:39:24.758] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+
+[2025-11-04 13:39:24.878] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:25.094] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:25.201] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:25.321] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:25.444] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:25.567] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:25.674] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:25.799] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:25.904] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:26.011] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:26.133] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:26.255] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:26.363] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:26.470] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:26.579] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:26.686] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:26.793] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:26.914] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:27.036] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:27.160] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:27.268] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:27.375] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:27.482] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:27.603] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:27.725] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:27.848] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:27.956] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:28.067] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:28.185] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:28.295] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:28.401] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:28.524] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:28.646] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:28.754] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:28.862] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:28.967] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:29.073] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:29.197] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:29.319] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:29.425] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:29.534] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:29.640] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:29.749] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:29.869] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:29.991] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:30.113] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:30.222] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:30.328] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:30.435] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:30.555] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:30.680] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:30.802] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:30.921] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:31.029] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:31.150] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:31.274] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:31.394] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:31.502] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:31.608] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:31.714] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:31.836] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:31.957] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:32.066] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:32.173] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:32.280] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:32.387] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:32.506] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:32.630] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:32.750] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:32.872] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:32.979] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:33.100] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:33.208] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:33.330] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:33.439] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:33.547] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:33.650] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:33.773] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:33.895] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:34.001] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:34.107] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:34.215] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:34.337] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:34.458] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:34.580] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:34.687] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:34.793] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:34.916] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:35.040] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:35.162] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:35.284] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:35.390] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:35.496] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:35.605] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:35.725] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:35.846] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:35.956] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:36.062] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:36.168] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:36.291] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:36.413] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:36.535] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:36.656] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:36.761] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:36.883] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:37.006] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:37.114] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:37.221] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:37.328] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요 하루 마치고 한잔 마시면 피로가 풀리고 기분이 한결 가벼워지는 느낌이에요
+[2025-11-04 13:39:37.436] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:37.542] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:37.665] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:37.790] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:37.911] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:38.019] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:38.125] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:38.233] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:38.356] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:38.478] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:38.600] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:38.707] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:38.815] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:38.924] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:39.033] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:39.153] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:39.261] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:39.384] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:39.507] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:39.630] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:39.760] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:39.912] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:40.047] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:40.153] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:40.261] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:40.384] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:40.570] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:40.691] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:40.798] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:40.908] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:41.015] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:41.121] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:41.229] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:41.352] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:41.475] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:41.596] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:41.704] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:41.811] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:41.920] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:42.028] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:42.137] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:42.247] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:42.355] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:42.478] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:42.599] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:42.721] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:42.830] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:42.942] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:43.065] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:43.188] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:43.294] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:43.401] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:43.525] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:43.645] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:43.753] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:43.859] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:43.968] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:44.075] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:44.183] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:44.305] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:44.430] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:44.552] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:44.661] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:44.767] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:44.873] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:44.994] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:45.118] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:45.240] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:45.364] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:45.471] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:45.580] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:45.687] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:45.811] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:45.963] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:46.085] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:46.207] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:46.315] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:46.421] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:46.527] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:46.649] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:46.771] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:46.895] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:47.003] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:47.111] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:47.232] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:47.499] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:47.627] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:47.759] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:47.881] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:48.004] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:48.110] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:48.217] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:48.326] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:48.433] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:39:48.547] | Error: Unable to find type [ClipboardTracker]. | Text: 
+[2025-11-04 13:39:24.987] | Error: Unable to find type [ClipboardTracker]. | Text: 시원한 맥주를 제일 좋아해요
+[2025-11-04 13:54:36.249] | PID: 46192 | Process: WindowsTerminal | Window: C:\WINDOWS\system32\cmd.exe | Length: 12 chars | Preview: Microsoft 서버
+[2025-11-04 13:55:29.129] | PID: 24276 | Process: Cursor | Window: .plan.md - AHK_처리_도구 - Cursor | Length: 3 chars | Preview: 333
+[2025-11-04 13:55:43.933] | PID: 46192 | Process: WindowsTerminal | Window: C:\WINDOWS\system32\cmd.exe | Length: 107 chars | Preview: [2025-11-04 13:55:29.129] | PID: 24276 | Cursor | .plan.md - AHK_처리_도구 - Cursor | 3 chars |   Preview: 333 | 
+[2025-11-04 13:57:47.269] | PID: 46192 | Process: WindowsTerminal | Window: C:\WINDOWS\system32\cmd.exe | Length: 3 chars | Preview: 333
+[2025-11-04 13:59:11.232] | PID: 46192 | Process: WindowsTerminal | Window: C:\WINDOWS\system32\cmd.exe | Length: 37 chars | Preview: [실행 중] Windows 근접 공유 (Nearby Sharing)
+[2025-11-04 14:03:06.644] | PID: 23244 | Process: CrossDeviceSettingsHost | Window: 모바일 장치 관리 | Length: 7 chars | Preview: 3333355
+[2025-11-04 14:05:07.172] | PID: 12380 | Process: ApplicationFrameHost | Window: 설정 | Length: 11 chars | Preview: 33333556776
+[2025-11-04 14:08:34.241] | PID: 40972 | Process: PhoneExperienceHost | Window: 휴대폰과 연결 | Length: 14 chars | Preview: 33333556776888
+[2025-11-04 14:11:52.511] | PID: 35928 | Process: chrome | Window: Microsoft account | 장치 - Chrome | Length: 78 chars | Preview: https://account.microsoft.com/devices?fref=home.drawers.devices.manage-devices
+[2025-11-04 14:19:36.285] | PID: 24276 | Process: Cursor | Window: .plan.md - AHK_처리_도구 - Cursor | Length: 16 chars | Preview: 3333355677688998
+[2025-11-04 14:26:35.419] | PID: 35012 | Process: WindowsTerminal | Window: C:\WINDOWS\system32\cmd.exe | Format: Text, UnicodeText, HTML | Length: 3 chars (1 lines, 1 words) | Preview: 키로거

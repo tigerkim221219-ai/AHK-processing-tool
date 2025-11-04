@@ -1,0 +1,11 @@
+﻿{
+    "Location":  {
+                     "Y":  -32000,
+                     "X":  -32000
+                 },
+    "Size":  {
+                 "Height":  28,
+                 "Width":  160
+             },
+    "WindowState":  "Minimized"
+}
